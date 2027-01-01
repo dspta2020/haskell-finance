@@ -1,0 +1,2 @@
+-- Need this file to get the VS code extension to work with HLS
+packages: bank-analyzer/
